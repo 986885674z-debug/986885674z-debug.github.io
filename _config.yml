@@ -1,0 +1,21 @@
+title: "Your Name"
+description: "记录一些思考与日常"
+author:
+  name: "Your Name"
+
+# 将此处改为你的 GitHub Pages 地址
+url: "https://yourusername.github.io"
+baseurl: ""
+
+markdown: kramdown
+highlighter: rouge
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - node_modules

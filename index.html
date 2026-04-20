@@ -1,0 +1,16 @@
+---
+layout: default
+---
+
+{% if site.posts.size == 0 %}
+<p class="empty-tip">还没有文章，开始写第一篇吧。</p>
+{% else %}
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li class="post-item">
+    <span class="post-date">{{ post.date | date: "%Y.%m.%d" }}</span>
+    <a href="{{ post.url | relative_url }}" class="post-link">{{ post.title }}</a>
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
