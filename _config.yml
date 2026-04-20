@@ -3,9 +3,8 @@ description: "记录一些思考与日常"
 author:
   name: "Your Name"
 
-# 将此处改为你的 GitHub Pages 地址
-url: "https://yourusername.github.io"
-baseurl: ""
+url: "https://986885674z-debug.github.io"
+baseurl: "/togo.github.io"
 
 markdown: kramdown
 highlighter: rouge
